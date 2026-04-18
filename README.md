@@ -1,3 +1,4 @@
+
 Учебный проект по дисциплине "Принципы разработки на языке Python"
 
 "Построение защищённого API для работы с большой языковой моделью"
@@ -92,18 +93,22 @@ http://0.0.0.0:8000/docs
 Пример работы приложения:
 
 регистрация пользователя:
-
+<img width="1031" height="515" alt="Регистрация" src="https://github.com/user-attachments/assets/8fe04bfa-f162-453a-aaea-d7f9fddda11f" />
 
 логин и получение JWT:
-
+<img width="1020" height="485" alt="Получение токена" src="https://github.com/user-attachments/assets/6b943f5b-65db-4978-9f96-82e9e4402f42" />
 
 авторизация через Swagger:
+<img width="454" height="340" alt="Авторизация" src="https://github.com/user-attachments/assets/945366df-1958-4a3e-b005-b69606c298b4" />
 
 
 вызов POST /chat:
+<img width="882" height="579" alt="Чат1" src="https://github.com/user-attachments/assets/ee91ef54-2ee1-4a9b-a586-6f2c0335d174" />
 
+<img width="879" height="579" alt="Чат2" src="https://github.com/user-attachments/assets/b99389d1-e923-44d5-ab21-a54fcd8bdc39" />
 
 получение истории через GET /chat/history:
-
+<img width="873" height="555" alt="Просмотр истории" src="https://github.com/user-attachments/assets/bb8b3cb9-14bb-4606-8425-69dfe785227d" />
 
 удаление истории через DELETE /chat/history:
+<img width="903" height="357" alt="Удаление истории" src="https://github.com/user-attachments/assets/1b89501e-44aa-4dd6-936c-ac1eeefaf189" />
